@@ -39,7 +39,7 @@ The guide should be applicable when migrating from frontend-components **version
 
 ## NotAuthorized
 
-- The default error description *“Contact your organization administrator(s) for more information or visit [My User Access](./iam/my-user-access) to learn more about your permissions.”* has been removed. 
+- The default error description *“Contact your organization administrator(s) for more information or visit [My User Access](https://console.redhat.com/iam/my-user-access) to learn more about your permissions.”* has been removed. 
 
   **SOLUTION:** pass a default value using the new `description` property 
 
